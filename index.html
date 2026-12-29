@@ -15,7 +15,8 @@
 <meta name="theme-color" content="#04182b">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/saira.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=2">
+<link rel="stylesheet" href="/assets/style.css?v=3">
+<script src="/assets/site.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#terminals">Skip to projects</a>
@@ -24,7 +25,7 @@
   <nav class="top" aria-label="Main">
     <a href="#terminals">Terminals</a>
     <a href="#ships">Ships</a>
-    <a href="#tools">Tools</a>
+    <a href="#web">Web</a>
     <a href="https://github.com/fiqzrilarz">GitHub</a>
   </nav>
   <div class="intro">
@@ -36,23 +37,26 @@
     </ul>
   </div>
   <!-- One cable per project. The list and the cables are in the same order. -->
-  <nav class="net" aria-label="All projects" style="--n:9">
-    <svg viewBox="0 0 400 432" preserveAspectRatio="none" aria-hidden="true"><path class="wire" pathLength="100" d="M0 188H70L234 24H400" style="--i:0"/><path class="wire" pathLength="100" d="M0 195H86L209 72H400" style="--i:1"/><path class="wire" pathLength="100" d="M0 202H102L184 120H400" style="--i:2"/><path class="wire" pathLength="100" d="M0 209H118L159 168H400" style="--i:3"/><path class="wire" pathLength="100" d="M0 216H134L134 216H400" style="--i:4"/><path class="wire" pathLength="100" d="M0 223H118L159 264H400" style="--i:5"/><path class="wire" pathLength="100" d="M0 230H102L184 312H400" style="--i:6"/><path class="wire" pathLength="100" d="M0 237H86L209 360H400" style="--i:7"/><path class="wire" pathLength="100" d="M0 244H70L234 408H400" style="--i:8"/><path class="pulse" pathLength="100" d="M0 188H70L234 24H400" style="--i:0"/><path class="pulse" pathLength="100" d="M0 195H86L209 72H400" style="--i:1"/><path class="pulse" pathLength="100" d="M0 202H102L184 120H400" style="--i:2"/><path class="pulse" pathLength="100" d="M0 209H118L159 168H400" style="--i:3"/><path class="pulse" pathLength="100" d="M0 216H134L134 216H400" style="--i:4"/><path class="pulse" pathLength="100" d="M0 223H118L159 264H400" style="--i:5"/><path class="pulse" pathLength="100" d="M0 230H102L184 312H400" style="--i:6"/><path class="pulse" pathLength="100" d="M0 237H86L209 360H400" style="--i:7"/><path class="pulse" pathLength="100" d="M0 244H70L234 408H400" style="--i:8"/></svg>
+  <nav class="net" aria-label="All projects" style="--n:10">
+    <div class="holo" aria-hidden="true"><canvas></canvas><p></p></div>
+    <svg viewBox="0 0 400 480" preserveAspectRatio="none" aria-hidden="true"><path class="wire" pathLength="100" d="M0 208.5H60L244.5 24H400" style="--i:0"/><path class="wire" pathLength="100" d="M0 215.5H76L219.5 72H400" style="--i:1"/><path class="wire" pathLength="100" d="M0 222.5H92L194.5 120H400" style="--i:2"/><path class="wire" pathLength="100" d="M0 229.5H108L169.5 168H400" style="--i:3"/><path class="wire" pathLength="100" d="M0 236.5H124L144.5 216H400" style="--i:4"/><path class="wire" pathLength="100" d="M0 243.5H124L144.5 264H400" style="--i:5"/><path class="wire" pathLength="100" d="M0 250.5H108L169.5 312H400" style="--i:6"/><path class="wire" pathLength="100" d="M0 257.5H92L194.5 360H400" style="--i:7"/><path class="wire" pathLength="100" d="M0 264.5H76L219.5 408H400" style="--i:8"/><path class="wire" pathLength="100" d="M0 271.5H60L244.5 456H400" style="--i:9"/><path class="pulse" pathLength="100" d="M0 208.5H60L244.5 24H400" style="--i:0"/><path class="pulse" pathLength="100" d="M0 215.5H76L219.5 72H400" style="--i:1"/><path class="pulse" pathLength="100" d="M0 222.5H92L194.5 120H400" style="--i:2"/><path class="pulse" pathLength="100" d="M0 229.5H108L169.5 168H400" style="--i:3"/><path class="pulse" pathLength="100" d="M0 236.5H124L144.5 216H400" style="--i:4"/><path class="pulse" pathLength="100" d="M0 243.5H124L144.5 264H400" style="--i:5"/><path class="pulse" pathLength="100" d="M0 250.5H108L169.5 312H400" style="--i:6"/><path class="pulse" pathLength="100" d="M0 257.5H92L194.5 360H400" style="--i:7"/><path class="pulse" pathLength="100" d="M0 264.5H76L219.5 408H400" style="--i:8"/><path class="pulse" pathLength="100" d="M0 271.5H60L244.5 456H400" style="--i:9"/></svg>
     <ol>
-        <li><a href="/3D-Jeti-Kuah-Langkawi/">Kuah Jetty</a></li>
-        <li><a href="/3D-Jeti-Kuala-Perlis/">Kuala Perlis Jetty</a></li>
-        <li><a href="/3D-Jeti-Kuala-Kedah/">Kuala Kedah Jetty</a></li>
-        <li><a href="/3D-Jeti-Swettenham-Pier/">Swettenham Pier</a></li>
-        <li><a href="/3D-Simulation-Titanic/">RMS Titanic</a></li>
-        <li><a href="/wantas-roro-2/">Wantas RORO 2</a></li>
-        <li><a href="/Ekspres-Bahagia-168/">Ekspres Bahagia 168</a></li>
-        <li><a href="/langkawi-auto-express-1/">Langkawi Auto Express 1</a></li>
-        <li><a href="https://help.fiqzrilarz.my/get">Aila Helpdesk</a></li>
+        <li><a href="/3D-Jeti-Kuah-Langkawi/">Kuah Jetty<small></small></a></li>
+        <li><a href="/3D-Jeti-Kuala-Perlis/">Kuala Perlis Jetty<small></small></a></li>
+        <li><a href="/3D-Jeti-Kuala-Kedah/">Kuala Kedah Jetty<small></small></a></li>
+        <li><a href="/3D-Jeti-Swettenham-Pier/">Swettenham Pier<small></small></a></li>
+        <li><a href="/3D-Simulation-Titanic/">RMS Titanic<small></small></a></li>
+        <li><a href="/wantas-roro-2/">Wantas RORO 2<small></small></a></li>
+        <li><a href="/Ekspres-Bahagia-168/">Ekspres Bahagia 168<small></small></a></li>
+        <li><a href="/langkawi-auto-express-1/">Langkawi Auto Express 1<small></small></a></li>
+        <li><a href="https://teratakummi.free.je/">Teratak Ummi Homestay<small></small></a></li>
+        <li><a href="https://help.fiqzrilarz.my/get">Aila Helpdesk<small></small></a></li>
     </ol>
   </nav>
 </header>
 
 <main>
+  <div class="rail" aria-hidden="true"><i></i></div>
   <!-- To add a model: copy one <article> block, then change its picture, title, text and both links. -->
   <section id="terminals" aria-labelledby="t1">
     <h2 id="t1">Ferry terminals in 3D</h2>
@@ -115,12 +119,21 @@
     <p class="small">All models are unofficial and not affiliated with any operator, port or shipyard. Viewers are in Malay. Kuah and Kuala Kedah site plans use data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
   </section>
 
-  <section id="tools" class="split" aria-labelledby="t3">
-    <h2 id="t3">Aila Helpdesk Support</h2>
-    <div>
-      <p>Remote help for a Windows PC. Share your ID and code with someone you trust, and they can see and control your PC to fix it. It works the other way round too.</p>
-      <p class="small">Only install it if you know the person on the other end. Page in Malay.</p>
-      <p class="links"><a class="go" href="https://help.fiqzrilarz.my/get">Get Aila Helpdesk</a></p>
+  <section id="web" aria-labelledby="t3">
+    <h2 id="t3">Web and tools</h2>
+    <div class="grid">
+      <article>
+        <a class="pic" href="https://teratakummi.free.je/" tabindex="-1" aria-hidden="true"><img src="/assets/teratak-ummi.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>Teratak Ummi Homestay</h3>
+        <p>Booking site for three homestays in Serdang, Kedah. Guests check free dates on a calendar, then book over WhatsApp. In Malay.</p>
+        <p class="links"><a class="go" href="https://teratakummi.free.je/" aria-label="Visit the Teratak Ummi Homestay site">Visit the site</a></p>
+      </article>
+      <article>
+        <a class="pic link" href="https://help.fiqzrilarz.my/get" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 570 321" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path class="flow" d="M200 146h170"/><rect x="55" y="96" width="140" height="94" rx="6"/><path d="M125 190v28M92 218h66"/><rect x="375" y="96" width="140" height="94" rx="6"/><path d="M445 190v28M412 218h66"/><path class="cur" d="m113 125 0 34 9-8 6 13 6-3-6-12 12-1zM433 125l0 34 9-8 6 13 6-3-6-12 12-1z"/></svg></a>
+        <h3>Aila Helpdesk Support</h3>
+        <p>Remote help for a Windows PC. Share your ID and code, and someone you trust can fix it from afar. Only install it if you know the person on the other end. In Malay.</p>
+        <p class="links"><a class="go" href="https://help.fiqzrilarz.my/get">Get Aila Helpdesk</a></p>
+      </article>
     </div>
   </section>
 
