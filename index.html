@@ -12,18 +12,19 @@
 <meta property="og:url" content="https://fiqzrilarz.my/">
 <meta property="og:image" content="https://fiqzrilarz.my/assets/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#011a31">
+<meta name="theme-color" content="#04182b">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/saira.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=2">
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
+<a class="skip" href="#terminals">Skip to projects</a>
 
 <header class="hero">
-  <nav aria-label="Main">
-    <a href="#projects">Projects</a>
-    <a href="#about">About</a>
+  <nav class="top" aria-label="Main">
+    <a href="#terminals">Terminals</a>
+    <a href="#ships">Ships</a>
+    <a href="#tools">Tools</a>
     <a href="https://github.com/fiqzrilarz">GitHub</a>
   </nav>
   <div class="intro">
@@ -34,67 +35,100 @@
       <li>Part Time Gamer</li>
     </ul>
   </div>
-  <img src="/assets/ferry-night.webp" width="1600" height="900" fetchpriority="high" alt="3D model of a car ferry crossing the sea at night, its deck lights on">
+  <!-- One cable per project. The list and the cables are in the same order. -->
+  <nav class="net" aria-label="All projects" style="--n:9">
+    <svg viewBox="0 0 400 432" preserveAspectRatio="none" aria-hidden="true"><path class="wire" pathLength="100" d="M0 188H70L234 24H400" style="--i:0"/><path class="wire" pathLength="100" d="M0 195H86L209 72H400" style="--i:1"/><path class="wire" pathLength="100" d="M0 202H102L184 120H400" style="--i:2"/><path class="wire" pathLength="100" d="M0 209H118L159 168H400" style="--i:3"/><path class="wire" pathLength="100" d="M0 216H134L134 216H400" style="--i:4"/><path class="wire" pathLength="100" d="M0 223H118L159 264H400" style="--i:5"/><path class="wire" pathLength="100" d="M0 230H102L184 312H400" style="--i:6"/><path class="wire" pathLength="100" d="M0 237H86L209 360H400" style="--i:7"/><path class="wire" pathLength="100" d="M0 244H70L234 408H400" style="--i:8"/><path class="pulse" pathLength="100" d="M0 188H70L234 24H400" style="--i:0"/><path class="pulse" pathLength="100" d="M0 195H86L209 72H400" style="--i:1"/><path class="pulse" pathLength="100" d="M0 202H102L184 120H400" style="--i:2"/><path class="pulse" pathLength="100" d="M0 209H118L159 168H400" style="--i:3"/><path class="pulse" pathLength="100" d="M0 216H134L134 216H400" style="--i:4"/><path class="pulse" pathLength="100" d="M0 223H118L159 264H400" style="--i:5"/><path class="pulse" pathLength="100" d="M0 230H102L184 312H400" style="--i:6"/><path class="pulse" pathLength="100" d="M0 237H86L209 360H400" style="--i:7"/><path class="pulse" pathLength="100" d="M0 244H70L234 408H400" style="--i:8"/></svg>
+    <ol>
+        <li><a href="/3D-Jeti-Kuah-Langkawi/">Kuah Jetty</a></li>
+        <li><a href="/3D-Jeti-Kuala-Perlis/">Kuala Perlis Jetty</a></li>
+        <li><a href="/3D-Jeti-Kuala-Kedah/">Kuala Kedah Jetty</a></li>
+        <li><a href="/3D-Jeti-Swettenham-Pier/">Swettenham Pier</a></li>
+        <li><a href="/3D-Simulation-Titanic/">RMS Titanic</a></li>
+        <li><a href="/wantas-roro-2/">Wantas RORO 2</a></li>
+        <li><a href="/Ekspres-Bahagia-168/">Ekspres Bahagia 168</a></li>
+        <li><a href="/langkawi-auto-express-1/">Langkawi Auto Express 1</a></li>
+        <li><a href="https://help.fiqzrilarz.my/get">Aila Helpdesk</a></li>
+    </ol>
+  </nav>
 </header>
 
 <main>
-  <section id="projects" aria-labelledby="projects-title">
-    <h2 id="projects-title">Projects</h2>
-
-    <!-- To add a project: copy one <article> block, then change its picture, title, text and link. -->
-    <article>
-      <a class="pic" href="/langkawi-auto-express-1/" tabindex="-1" aria-hidden="true"><img src="/assets/ferry-dusk.webp" width="1140" height="642" loading="lazy" alt=""></a>
-      <div>
-        <h3>Langkawi Auto Express 1 in 3D</h3>
-        <p>The ferry at the top of this page, in your browser. Turn it around, lower the ramps, load the cars, slice the hull open or walk the decks.</p>
-        <p class="small">Unofficial model, not affiliated with the operator or the shipyard. Interface in Malay.</p>
-        <a class="go" href="/langkawi-auto-express-1/">Open the 3D model</a>
-      </div>
-    </article>
-
-    <article>
-      <a class="pic" href="/3D-Jeti-Kuah-Langkawi/" tabindex="-1" aria-hidden="true"><img src="/assets/jeti-kuah.webp" width="1140" height="642" loading="lazy" alt=""></a>
-      <div>
-        <h3>Kuah Jetty, Langkawi in 3D</h3>
-        <p>The passenger ferry terminal, its three piers and Jetty Point at 1:1 scale. Fly over it, walk the piers, switch between day and night, or download the model for a game engine.</p>
-        <p class="small">Unofficial model. Site plan from OpenStreetMap data, © OpenStreetMap contributors. Interface in Malay.</p>
-        <a class="go" href="/3D-Jeti-Kuah-Langkawi/">Open the 3D model</a>
-      </div>
-    </article>
-
-    <article>
-      <a class="pic" href="/3D-Jeti-Kuala-Kedah/" tabindex="-1" aria-hidden="true"><img src="/assets/jeti-kuala-kedah.webp" width="1140" height="642" loading="lazy" alt=""></a>
-      <div>
-        <h3>Kuala Kedah Jetty in 3D</h3>
-        <p>The new ferry terminal, still under construction and expected in 2027. Walk through it, measure it, change the tide, or click any part to see what it is based on.</p>
-        <p class="small">Unofficial model with estimated dimensions. Site plan from OpenStreetMap data, © OpenStreetMap contributors. Interface in Malay.</p>
-        <a class="go" href="/3D-Jeti-Kuala-Kedah/">Open the 3D model</a>
-      </div>
-    </article>
-
-    <article>
-      <div class="pic link" aria-hidden="true">
-        <svg viewBox="0 0 570 321" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-          <path d="M195 146h180" class="wire"/>
-          <rect x="55" y="96" width="140" height="94" rx="6"/><path d="M125 190v28M92 218h66"/>
-          <rect x="375" y="96" width="140" height="94" rx="6"/><path d="M445 190v28M412 218h66"/>
-          <path class="cur" d="m113 125 0 34 9-8 6 13 6-3-6-12 12-1zM433 125l0 34 9-8 6 13 6-3-6-12 12-1z"/>
-        </svg>
-      </div>
-      <div>
-        <h3>Aila Helpdesk Support</h3>
-        <p>Remote help for a Windows PC. Share your ID and code with someone you trust, and they can see and control your PC to fix it. It works the other way round too.</p>
-        <p class="small">Only install it if you know the person on the other end. Page in Malay.</p>
-        <a class="go" href="https://help.fiqzrilarz.my/get">Get Aila Helpdesk</a>
-      </div>
-    </article>
+  <!-- To add a model: copy one <article> block, then change its picture, title, text and both links. -->
+  <section id="terminals" aria-labelledby="t1">
+    <h2 id="t1">Ferry terminals in 3D</h2>
+    <div class="grid">
+      <article>
+        <a class="pic" href="/3D-Jeti-Kuah-Langkawi/" tabindex="-1" aria-hidden="true"><img src="/assets/jeti-kuah.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>Kuah Jetty</h3>
+        <p>Langkawi. The passenger terminal, three piers and Jetty Point at 1:1 scale. Walk the piers by day or night.</p>
+        <p class="links"><a class="go" href="/3D-Jeti-Kuah-Langkawi/" aria-label="Open Kuah Jetty in 3D">Open in 3D</a><a href="https://github.com/fiqzrilarz/3D-Jeti-Kuah-Langkawi" aria-label="Kuah Jetty source on GitHub">Source on GitHub</a></p>
+      </article>
+      <article>
+        <a class="pic" href="/3D-Jeti-Kuala-Perlis/" tabindex="-1" aria-hidden="true"><img src="/assets/jeti-kuala-perlis.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>Kuala Perlis Jetty</h3>
+        <p>Perlis. Lift the roof off the terminal, or strip away the vehicles, landscaping and ferry layer by layer.</p>
+        <p class="links"><a class="go" href="/3D-Jeti-Kuala-Perlis/" aria-label="Open Kuala Perlis Jetty in 3D">Open in 3D</a><a href="https://github.com/fiqzrilarz/3D-Jeti-Kuala-Perlis" aria-label="Kuala Perlis Jetty source on GitHub">Source on GitHub</a></p>
+      </article>
+      <article>
+        <a class="pic" href="/3D-Jeti-Kuala-Kedah/" tabindex="-1" aria-hidden="true"><img src="/assets/jeti-kuala-kedah.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>Kuala Kedah Jetty</h3>
+        <p>Kedah. The new terminal, expected in 2027. Walk it, measure it, change the tide.</p>
+        <p class="links"><a class="go" href="/3D-Jeti-Kuala-Kedah/" aria-label="Open Kuala Kedah Jetty in 3D">Open in 3D</a><a href="https://github.com/fiqzrilarz/3D-Jeti-Kuala-Kedah" aria-label="Kuala Kedah Jetty source on GitHub">Source on GitHub</a></p>
+      </article>
+      <article>
+        <a class="pic" href="/3D-Jeti-Swettenham-Pier/" tabindex="-1" aria-hidden="true"><img src="/assets/swettenham-pier.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>Swettenham Pier</h3>
+        <p>George Town, Penang. The cruise terminal, its gallery, berths and small-boat pontoon.</p>
+        <p class="links"><a class="go" href="/3D-Jeti-Swettenham-Pier/" aria-label="Open Swettenham Pier in 3D">Open in 3D</a><a href="https://github.com/fiqzrilarz/3D-Jeti-Swettenham-Pier" aria-label="Swettenham Pier source on GitHub">Source on GitHub</a></p>
+      </article>
+    </div>
   </section>
 
-  <section id="about" aria-labelledby="about-title">
-    <h2 id="about-title">About</h2>
+  <section id="ships" aria-labelledby="t2">
+    <h2 id="t2">Ships in 3D</h2>
+    <div class="grid">
+      <article>
+        <a class="pic" href="/3D-Simulation-Titanic/" tabindex="-1" aria-hidden="true"><img src="/assets/titanic.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>RMS Titanic</h3>
+        <p>Explore the ship, then follow the night from the iceberg at 23:39 to the sinking at 02:20.</p>
+        <p class="links"><a class="go" href="/3D-Simulation-Titanic/" aria-label="Open RMS Titanic in 3D">Open in 3D</a><a href="https://github.com/fiqzrilarz/3D-Simulation-Titanic" aria-label="RMS Titanic source on GitHub">Source on GitHub</a></p>
+      </article>
+      <article>
+        <a class="pic" href="/wantas-roro-2/" tabindex="-1" aria-hidden="true"><img src="/assets/wantas-roro-2.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>Wantas RORO 2</h3>
+        <p>Car ferry, Kuala Perlis to Langkawi. Pull the decks apart and lower each ramp.</p>
+        <p class="links"><a class="go" href="/wantas-roro-2/" aria-label="Open Wantas RORO 2 in 3D">Open in 3D</a><a href="https://github.com/fiqzrilarz/wantas-roro-2" aria-label="Wantas RORO 2 source on GitHub">Source on GitHub</a></p>
+      </article>
+      <article>
+        <a class="pic" href="/Ekspres-Bahagia-168/" tabindex="-1" aria-hidden="true"><img src="/assets/ekspres-bahagia-168.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>Ekspres Bahagia 168</h3>
+        <p>Passenger catamaran, Langkawi. Compare the model with its photo references.</p>
+        <p class="links"><a class="go" href="/Ekspres-Bahagia-168/" aria-label="Open Ekspres Bahagia 168 in 3D">Open in 3D</a><a href="https://github.com/fiqzrilarz/Ekspres-Bahagia-168" aria-label="Ekspres Bahagia 168 source on GitHub">Source on GitHub</a></p>
+      </article>
+      <article>
+        <a class="pic" href="/langkawi-auto-express-1/" tabindex="-1" aria-hidden="true"><img src="/assets/langkawi-auto-express-1.webp" width="1200" height="675" loading="lazy" alt=""></a>
+        <h3>Langkawi Auto Express 1</h3>
+        <p>Car ferry, Langkawi. Load the cars, slice the hull open or walk the decks.</p>
+        <p class="links"><a class="go" href="/langkawi-auto-express-1/" aria-label="Open Langkawi Auto Express 1 in 3D">Open in 3D</a><a href="https://github.com/fiqzrilarz/langkawi-auto-express-1" aria-label="Langkawi Auto Express 1 source on GitHub">Source on GitHub</a></p>
+      </article>
+    </div>
+    <p class="small">All models are unofficial and not affiliated with any operator, port or shipyard. Viewers are in Malay. Kuah and Kuala Kedah site plans use data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+  </section>
+
+  <section id="tools" class="split" aria-labelledby="t3">
+    <h2 id="t3">Aila Helpdesk Support</h2>
+    <div>
+      <p>Remote help for a Windows PC. Share your ID and code with someone you trust, and they can see and control your PC to fix it. It works the other way round too.</p>
+      <p class="small">Only install it if you know the person on the other end. Page in Malay.</p>
+      <p class="links"><a class="go" href="https://help.fiqzrilarz.my/get">Get Aila Helpdesk</a></p>
+    </div>
+  </section>
+
+  <section id="about" class="split" aria-labelledby="t4">
+    <h2 id="t4">About</h2>
     <div>
       <p>I work in infrastructure. Outside of that I vibe code, mostly out of fear of missing out, and game when there is time left. This site is where the results end up.</p>
-      <a class="go" href="https://github.com/fiqzrilarz">Find me on GitHub</a>
+      <p class="links"><a href="https://github.com/fiqzrilarz">Find me on GitHub</a></p>
     </div>
   </section>
 </main>
